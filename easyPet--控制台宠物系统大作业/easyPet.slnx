@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="easyPet/easyPet.vcxproj" Id="7b76a3b9-e92f-4ece-bbc8-4718e60d051b" />
+</Solution>
